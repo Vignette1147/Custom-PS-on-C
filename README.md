@@ -15,4 +15,5 @@ make
 - `-w <СЕК>` — живой режим: обновлять экран каждые `N` секунд. Завершается по `Ctrl+C` с выводом `bye` в `stderr` и кодом `130`.
 - При передаче неизвестного флага или некорректного аргумента выводит справку по использованию в `stderr` и завершается с кодом `2`.
 
-<img width="2732" height="1536" alt="AnoMaxo" src="https://github.com/user-attachments/assets/8e2e8331-4ac1-416a-91c9-12a8daa7e148" />
+<img width="2732" height="1536" alt="AnoMaxo" src="https://github.com/user-attachments/assets/ad6b0b33-3303-4b04-bbb5-bd623ae587cf" />
+
