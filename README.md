@@ -1,4 +1,3 @@
-<img width="2732" height="1536" alt="Melu-chan (39513434)" src="https://github.com/user-attachments/assets/51bd2601-3b93-4df3-a58c-35be20b1a41f" />
 # Custom-PS-on-C
 ну лаба чо еще сказать
 
@@ -16,5 +15,7 @@ make
 - `-w <СЕК>` — живой режим: обновлять экран каждые `N` секунд. Завершается по `Ctrl+C` с выводом `bye` в `stderr` и кодом `130`.
 - При передаче неизвестного флага или некорректного аргумента выводит справку по использованию в `stderr` и завершается с кодом `2`.
 
-![AnoMaxo](AnoMaxo.jpg)
+
+<img width="1080" height="720" alt="photo_2026-12-05_16-24-07 (convert io)" src="https://github.com/user-attachments/assets/de1057c6-4015-4755-a545-285a4428d96e" />
+
 
