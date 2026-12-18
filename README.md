@@ -1,3 +1,4 @@
+<img width="2732" height="1536" alt="Melu-chan (39513434)" src="https://github.com/user-attachments/assets/51bd2601-3b93-4df3-a58c-35be20b1a41f" />
 # Custom-PS-on-C
 ну лаба чо еще сказать
 
